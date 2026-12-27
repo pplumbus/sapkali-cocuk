@@ -1,0 +1,5 @@
+{
+  "name": "sapkali-cocuk",
+  "owner": { "name": "pplumbus" },
+  "plugins": [{ "name": "sapkali-cocuk", "source": "./", "description": "Mesaj kutusunun yanında Vietnam şapkalı ASCII çocuk" }]
+}
